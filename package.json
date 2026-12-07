@@ -16,7 +16,7 @@
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.65.1",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "autoprefixer": "^10.7.0",
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.9",
